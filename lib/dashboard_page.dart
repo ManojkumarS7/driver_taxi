@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'driver_settings_page.dart';
 import 'driver_home.dart';
+import 'appbase_color.dart';
 
 class DriverDashboardPage extends StatefulWidget {
   const DriverDashboardPage({Key? key}) : super(key: key);
@@ -23,7 +24,7 @@ class _DriverDashboardPageState extends State<DriverDashboardPage> {
     return Scaffold(
       backgroundColor: Colors.grey.shade50,
       appBar: AppBar(
-        backgroundColor: Color(0xFFFEBE10),
+        backgroundColor: AppBaseColor.primary,
         elevation: 0,
         title: const Text(
           'Driver Dashboard',
@@ -108,7 +109,7 @@ class _DriverDashboardPageState extends State<DriverDashboardPage> {
           ),
           );
         },
-        backgroundColor: Color(0xFFFEBE10),
+        backgroundColor: AppBaseColor.primary,
         icon: const Icon(Icons.directions_car, color: Colors.white),
         label: const Text(
           'Find Rides',
@@ -124,14 +125,14 @@ class _DriverDashboardPageState extends State<DriverDashboardPage> {
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(
         gradient: LinearGradient(
-          colors: [Color(0xFFFEBE10), Color(0xFFFEBE10).withOpacity(0.8)],
+          colors: [AppBaseColor.primary, Color(0xFFFEBE10).withOpacity(0.8)],
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
         ),
         borderRadius: BorderRadius.circular(16),
         boxShadow: [
           BoxShadow(
-            color: Color(0xFFFEBE10).withOpacity(0.3),
+            color: AppBaseColor.primary.withOpacity(0.3),
             blurRadius: 10,
             offset: const Offset(0, 5),
           ),
@@ -168,7 +169,7 @@ class _DriverDashboardPageState extends State<DriverDashboardPage> {
                 backgroundColor: Colors.white,
                 child: Icon(
                   Icons.person,
-                  color: Color(0xFFFEBE10),
+                  color: AppBaseColor.primary,
                   size: 30,
                 ),
               ),
@@ -226,7 +227,7 @@ class _DriverDashboardPageState extends State<DriverDashboardPage> {
             children: [
               Icon(
                 Icons.account_balance_wallet,
-                color: Color(0xFFFEBE10),
+                color: AppBaseColor.primary,
                 size: 20,
               ),
               const SizedBox(width: 8),
@@ -362,7 +363,7 @@ class _DriverDashboardPageState extends State<DriverDashboardPage> {
                   icon: Icons.access_time,
                   label: 'Online Time',
                   value: '0',
-                  color: Color(0xFFFEBE10),
+                  color: AppBaseColor.primary,
                 ),
               ),
               Expanded(
@@ -463,13 +464,13 @@ class _DriverDashboardPageState extends State<DriverDashboardPage> {
         ),
         child: Column(
           children: [
-            Icon(icon, color: Color(0xFFFEBE10), size: 24),
+            Icon(icon, color: AppBaseColor.primary, size: 24),
             const SizedBox(height: 8),
             Text(
               label,
               style: TextStyle(
                 fontSize: 12,
-                color: Color(0xFFFEBE10),
+                color: AppBaseColor.primary,
                 fontWeight: FontWeight.w500,
               ),
             ),

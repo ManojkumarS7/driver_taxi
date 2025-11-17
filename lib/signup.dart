@@ -9,6 +9,7 @@ import 'dart:math' as math;
 import 'package:geolocator/geolocator.dart';
 import 'package:driver_taxi/Driver_address_fields.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
+import 'appbase_color.dart';
 
 class SignupPage extends StatefulWidget {
   @override
@@ -70,7 +71,7 @@ class _SignupPageState extends State<SignupPage> with TickerProviderStateMixin {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
             content: Text('Location services are disabled. Please enable them.'),
-            backgroundColor: Colors.orange.shade400,
+            backgroundColor: AppBaseColor.primary,
           ),
         );
         return;
@@ -84,7 +85,7 @@ class _SignupPageState extends State<SignupPage> with TickerProviderStateMixin {
           ScaffoldMessenger.of(context).showSnackBar(
             SnackBar(
               content: Text('Location permissions are denied.'),
-              backgroundColor: Colors.orange.shade400,
+              backgroundColor: AppBaseColor.primary,
             ),
           );
           return;
@@ -95,7 +96,7 @@ class _SignupPageState extends State<SignupPage> with TickerProviderStateMixin {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
             content: Text('Location permissions are permanently denied. Please enable them in app settings.'),
-            backgroundColor: Colors.orange.shade400,
+            backgroundColor: AppBaseColor.primary,
           ),
         );
         return;
@@ -253,7 +254,7 @@ class _SignupPageState extends State<SignupPage> with TickerProviderStateMixin {
                                         mainAxisSize: MainAxisSize.min,
                                         children: [
                                           Icon(Icons.phone_outlined,
-                                              color:  Color(0xFFFEBE10)),
+                                              color:  AppBaseColor.primary),
                                           SizedBox(width: 8),
                                           Text(
                                             '+91',
@@ -312,7 +313,7 @@ class _SignupPageState extends State<SignupPage> with TickerProviderStateMixin {
                                     hintText: 'Full Address',
                                     hintStyle: TextStyle(color: Colors.grey.shade400),
                                     prefixIcon: Icon(Icons.location_on_outlined,
-                                        color:  Color(0xFFFEBE10)),
+                                        color: AppBaseColor.primary),
                                     border: InputBorder.none,
                                     contentPadding: EdgeInsets.symmetric(
                                         horizontal: 20, vertical: 18),
@@ -343,7 +344,7 @@ class _SignupPageState extends State<SignupPage> with TickerProviderStateMixin {
                                       height: 20,
                                       child: CircularProgressIndicator(
                                         strokeWidth: 2,
-                                        valueColor: AlwaysStoppedAnimation( Color(0xFFFEBE10)),
+                                        valueColor: AlwaysStoppedAnimation( AppBaseColor.primary),
                                       ),
                                     )
                                         : Icon(
@@ -387,7 +388,7 @@ class _SignupPageState extends State<SignupPage> with TickerProviderStateMixin {
                                         child: Text(
                                           'Retry',
                                           style: TextStyle(
-                                            color:  Color(0xFFFEBE10),
+                                            color: AppBaseColor.primary,
                                             fontWeight: FontWeight.bold,
                                           ),
                                         ),
@@ -414,7 +415,7 @@ class _SignupPageState extends State<SignupPage> with TickerProviderStateMixin {
                                           _termsAccepted = value ?? false;
                                         });
                                       },
-                                      activeColor:  Color(0xFFFEBE10),
+                                      activeColor: AppBaseColor.primary,
                                       checkColor: Colors.white,
                                       side: BorderSide(
                                         color: Colors.white.withOpacity(0.5),
@@ -432,7 +433,7 @@ class _SignupPageState extends State<SignupPage> with TickerProviderStateMixin {
                                             TextSpan(
                                               text: 'Terms of Service',
                                               style: TextStyle(
-                                                color:  Color(0xFFFEBE10),
+                                                color:  AppBaseColor.primary,
                                                 fontWeight: FontWeight.w600,
                                                 decoration: TextDecoration.underline,
                                               ),
@@ -441,7 +442,7 @@ class _SignupPageState extends State<SignupPage> with TickerProviderStateMixin {
                                             TextSpan(
                                               text: 'Privacy Policy',
                                               style: TextStyle(
-                                                color:  Color(0xFFFEBE10),
+                                                color: AppBaseColor.primary,
                                                 fontWeight: FontWeight.w600,
                                                 decoration: TextDecoration.underline,
                                               ),
@@ -465,10 +466,10 @@ class _SignupPageState extends State<SignupPage> with TickerProviderStateMixin {
                                       ? null
                                       : _signup,
                                   style: ElevatedButton.styleFrom(
-                                    backgroundColor:  Color(0xFFFEBE10),
+                                    backgroundColor: AppBaseColor.primary,
                                     foregroundColor: Colors.white,
                                     elevation: 8,
-                                    shadowColor:  Color(0xFFFEBE10).withOpacity(0.5),
+                                    shadowColor: AppBaseColor.primary.withOpacity(0.5),
                                     shape: RoundedRectangleBorder(
                                       borderRadius: BorderRadius.circular(16),
                                     ),
@@ -569,7 +570,7 @@ class _SignupPageState extends State<SignupPage> with TickerProviderStateMixin {
         decoration: InputDecoration(
           hintText: hintText,
           hintStyle: TextStyle(color: Colors.grey.shade400),
-          prefixIcon: Icon(prefixIcon, color:  Color(0xFFFEBE10)),
+          prefixIcon: Icon(prefixIcon, color: AppBaseColor.primary),
           border: InputBorder.none,
           contentPadding: EdgeInsets.symmetric(horizontal: 20, vertical: 18),
         ),
@@ -695,7 +696,7 @@ class AnimatedBackground extends StatelessWidget {
                   child: Icon(
                     Icons.local_taxi,
                     size: 40,
-                    color:  Color(0xFFFEBE10).withOpacity(0.3),
+                    color:  AppBaseColor.primary.withOpacity(0.3),
                   ),
                 ),
               );
@@ -715,7 +716,7 @@ class AnimatedBackground extends StatelessWidget {
                   child: Icon(
                     Icons.local_taxi,
                     size: 40,
-                    color:  Color(0xFFFEBE10).withOpacity(0.2),
+                    color: AppBaseColor.primary.withOpacity(0.2),
                   ),
                 ),
               );

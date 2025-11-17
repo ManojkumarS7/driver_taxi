@@ -8,6 +8,7 @@ import 'package:geocoding/geocoding.dart';
 import 'package:http/http.dart' as http;
 import 'dart:math' as math;
 import 'dashboard_page.dart';
+import 'appbase_color.dart';
 
 class MapPage extends StatefulWidget {
   @override
@@ -485,7 +486,7 @@ class _MapPageState extends State<MapPage> {
             Polyline(
               polylineId: const PolylineId('search_route'),
               points: routeDetails.polylinePoints,
-              color: Colors.blue,
+              color: AppBaseColor.primary,
               width: 5,
               patterns: [],
             ),
@@ -620,7 +621,7 @@ class _MapPageState extends State<MapPage> {
         return AlertDialog(
           title: const Row(
             children: [
-              Icon(Icons.directions, color: Colors.blue),
+              Icon(Icons.directions, color: AppBaseColor.primary),
               SizedBox(width: 8),
               Text('Route Details'),
             ],
@@ -638,25 +639,25 @@ class _MapPageState extends State<MapPage> {
                   ),
                   child: Row(
                     children: [
-                      const Icon(Icons.access_time, color: Colors.blue, size: 20),
+                      const Icon(Icons.access_time, color: AppBaseColor.primary, size: 20),
                       const SizedBox(width: 8),
                       Text(
                         routeDetails.duration,
                         style: const TextStyle(
                           fontSize: 18,
                           fontWeight: FontWeight.bold,
-                          color: Colors.blue,
+                          color: AppBaseColor.primary,
                         ),
                       ),
                       const Spacer(),
-                      const Icon(Icons.straighten, color: Colors.blue, size: 20),
+                      const Icon(Icons.straighten, color: AppBaseColor.primary, size: 20),
                       const SizedBox(width: 8),
                       Text(
                         routeDetails.distance,
                         style: const TextStyle(
                           fontSize: 18,
                           fontWeight: FontWeight.bold,
-                          color: Colors.blue,
+                          color: AppBaseColor.primary,
                         ),
                       ),
                     ],
@@ -758,7 +759,7 @@ class _MapPageState extends State<MapPage> {
               icon: const Icon(Icons.navigation, size: 18),
               label: const Text('Navigate'),
               style: ElevatedButton.styleFrom(
-                backgroundColor: Colors.blue,
+                backgroundColor: AppBaseColor.primary,
                 foregroundColor: Colors.white,
               ),
             ),
@@ -912,7 +913,7 @@ class _MapPageState extends State<MapPage> {
                     child: Icon(
                       Icons.person,
                       size: 40,
-                      color: Colors.blue,
+                      color: AppBaseColor.primary,
                     ),
                   ),
                   const SizedBox(height: 8),
@@ -1269,7 +1270,7 @@ class _MapPageState extends State<MapPage> {
           FloatingActionButton.small(
             heroTag: "location",
             onPressed: _getCurrentLocation,
-            backgroundColor: Colors.blue.shade600,
+            backgroundColor: AppBaseColor.primary,
             child: const Icon(Icons.my_location, color: Colors.white),
             tooltip: 'Get Current Location',
           ),
@@ -1277,7 +1278,7 @@ class _MapPageState extends State<MapPage> {
           FloatingActionButton.small(
             heroTag: "polyline",
             onPressed: _drawPolyline,
-            backgroundColor: Colors.blue.shade600,
+            backgroundColor: AppBaseColor.primary,
             child: const Icon(Icons.route, color: Colors.white),
             tooltip: 'Draw Route',
           ),
@@ -1285,7 +1286,7 @@ class _MapPageState extends State<MapPage> {
           FloatingActionButton.small(
             heroTag: "clear",
             onPressed: _clearMap,
-            backgroundColor: Colors.blue.shade600,
+            backgroundColor: AppBaseColor.primary,
             child: const Icon(Icons.clear, color: Colors.white),
             tooltip: 'Clear Map',
           ),

@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'signup.dart';
 import 'dart:convert';
 import 'package:http/http.dart' as http;
+import 'appbase_color.dart';
 
 class LoginPage extends StatefulWidget {
   @override
@@ -69,47 +70,12 @@ class _LoginPageState extends State<LoginPage> with TickerProviderStateMixin {
                 child: Column(
                   children: [
                     Container(
-                      width: 100,
-                      height: 100,
-                      decoration: BoxDecoration(
+                      width: 250,
+                      height: 250,
 
-                        gradient: LinearGradient(
-                          colors: [Color(0xFFFFC72C), Color(0xFFFEBE10)],
-                          begin: Alignment.topLeft,
-                          end: Alignment.bottomRight,
-                        ),
-                        // color: Colors.blue.shade600,
-                        borderRadius: BorderRadius.circular(20),
-                        boxShadow: [
-                          BoxShadow(
-                            color: Color(0xFFFEBE10).withOpacity(0.2),
-                            blurRadius: 2.0,
-                            offset: Offset(0, 10),
-                          ),
-                        ],
-                      ),
-                      child: Icon(
-                        Icons.local_taxi_sharp,
-                        size: 50,
-                        color: Colors.white,
-                      ),
+                      child: Image.asset('assets/images/logo2.png')
                     ),
-                    SizedBox(height: 20),
-                    Text(
-                      'Driver Taxi',
-                      style: TextStyle(
-                        fontSize: 32,
-                        fontWeight: FontWeight.bold,
-                        color: Colors.white,
-                      ),
-                    ),
-                    Text(
-                      "You talkin' to me?",
-                      style: TextStyle(
-                        fontSize: 16,
-                        color: Colors.white70,
-                      ),
-                    ),
+
                   ],
                 ),
               ),
@@ -175,7 +141,7 @@ class _LoginPageState extends State<LoginPage> with TickerProviderStateMixin {
                       child: ElevatedButton(
                         onPressed: _isLoading ? null : _Login,
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: Color(0xFFFEBE10),
+                          backgroundColor: AppBaseColor.primary,
                           foregroundColor: Colors.white,
                           elevation: 0,
                           shape: RoundedRectangleBorder(
@@ -258,7 +224,7 @@ class _LoginPageState extends State<LoginPage> with TickerProviderStateMixin {
                       child: Text(
                         'Sign Up',
                         style: TextStyle(
-                          color: Color(0xFFFEBE10),
+                          color: AppBaseColor.primary,
                           fontWeight: FontWeight.w600,
                         ),
                       ),
@@ -352,7 +318,7 @@ class AnimatedBackground extends StatelessWidget {
                   child: Icon(
                     Icons.local_taxi,
                     size: 40,
-                    color: Color(0xFFFEBE10).withOpacity(0.3),
+                    color: AppBaseColor.primary.withOpacity(0.3),
                   ),
                 ),
               );
@@ -372,7 +338,7 @@ class AnimatedBackground extends StatelessWidget {
                   child: Icon(
                     Icons.local_taxi,
                     size: 40,
-                    color: Color(0xFFFEBE10).withOpacity(0.2),
+                    color: AppBaseColor.primary.withOpacity(0.2),
                   ),
                 ),
               );

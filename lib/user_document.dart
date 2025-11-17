@@ -184,7 +184,7 @@ class _DocumentUploadPageState extends State<DocumentUploadPage> with TickerProv
       // Retrieve all stored data from secure storage
       String? name = await _secureStorage.read(key: 'name');
       String? email = await _secureStorage.read(key: 'email');
-      String? password = await _secureStorage.read(key: 'password') ?? 'default123'; // You may need to add password field
+      // String? password = await _secureStorage.read(key: 'password') ?? 'default123'; // You may need to add password field
       String? phoneNumber = await _secureStorage.read(key: 'phone_number');
       String? address = await _secureStorage.read(key: 'address');
       String? latitude = await _secureStorage.read(key: 'latitude');
@@ -220,7 +220,7 @@ class _DocumentUploadPageState extends State<DocumentUploadPage> with TickerProv
       // Add text fields
       request.fields['name'] = name ?? '';
       request.fields['email'] = email ?? '';
-      request.fields['password'] = password;
+      // request.fields['password'] = password;
       request.fields['phone_number'] = phoneNumber ?? '';
       request.fields['address'] = address ?? '';
       request.fields['latitude'] = latitude ?? '';

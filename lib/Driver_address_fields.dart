@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:country_state_city_pro/country_state_city_pro.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'cab_detailPage.dart';
+import 'appbase_color.dart';
 
 class DriverAddressFieldsPage extends StatefulWidget {
   @override
@@ -80,7 +81,7 @@ class _DriverAddressFieldsPageState extends State<DriverAddressFieldsPage> with 
               },
               child: const Text(
                 'OK',
-                style: TextStyle(color: Color(0xFFFEBE10)),
+                style: TextStyle(color: AppBaseColor.primary),
               ),
             ),
           ],
@@ -155,7 +156,7 @@ class _DriverAddressFieldsPageState extends State<DriverAddressFieldsPage> with 
                           padding: EdgeInsets.symmetric(vertical: 20),
                           child: Column(
                             children: [
-                              Icon(Icons.location_on, size: 48, color: Color(0xFFFEBE10)),
+                              Icon(Icons.location_on, size: 48, color: AppBaseColor.primary),
                               SizedBox(height: 12),
                               Text(
                                 'Enter Your Address Details',
@@ -175,7 +176,7 @@ class _DriverAddressFieldsPageState extends State<DriverAddressFieldsPage> with 
                         Card(
                           elevation: 8,
                           color: Colors.black12,
-                          shadowColor: Color(0xFFFEBE10),
+                          shadowColor: AppBaseColor.primary,
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(16),
                           ),
@@ -197,10 +198,10 @@ class _DriverAddressFieldsPageState extends State<DriverAddressFieldsPage> with 
                                   textFieldDecoration: InputDecoration(
                                     fillColor: Colors.white,
                                     filled: true,
-                                    suffixIcon: Icon(Icons.arrow_drop_down, color: Color(0xFFFEBE10)),
+                                    suffixIcon: Icon(Icons.arrow_drop_down, color: AppBaseColor.primary),
                                     border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
                                     enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
-                                    focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide(color: Color(0xFFFEBE10), width: 2)),
+                                    focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide(color: AppBaseColor.primary, width: 2)),
                                   ),
                                 ),
                                 SizedBox(height: 8),
@@ -210,10 +211,10 @@ class _DriverAddressFieldsPageState extends State<DriverAddressFieldsPage> with 
                                     hintText: 'Area / Village',
                                     fillColor: Colors.white,
                                     filled: true,
-                                    prefixIcon: Icon(Icons.home, color: Color(0xFFFEBE10)),
+                                    prefixIcon: Icon(Icons.home, color: AppBaseColor.primary),
                                     border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
                                     enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
-                                    focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide(color: Color(0xFFFEBE10), width: 2)),
+                                    focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide(color: AppBaseColor.primary, width: 2)),
                                   ),
                                 ),
                                 SizedBox(height: 8),
@@ -223,10 +224,10 @@ class _DriverAddressFieldsPageState extends State<DriverAddressFieldsPage> with 
                                     hintText: 'Door no',
                                     fillColor: Colors.white,
                                     filled: true,
-                                    prefixIcon: Icon(Icons.home, color: Color(0xFFFEBE10)),
+                                    prefixIcon: Icon(Icons.home, color: AppBaseColor.primary),
                                     border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
                                     enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
-                                    focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide(color: Color(0xFFFEBE10), width: 2)),
+                                    focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide(color: AppBaseColor.primary, width: 2)),
                                   ),
                                 ),
                                 SizedBox(height: 20),
@@ -242,10 +243,10 @@ class _DriverAddressFieldsPageState extends State<DriverAddressFieldsPage> with 
                                     hintText: 'Enter postal code',
                                     fillColor: Colors.white,
                                     filled: true,
-                                    prefixIcon: Icon(Icons.mail, color: Color(0xFFFEBE10)),
+                                    prefixIcon: Icon(Icons.mail, color: AppBaseColor.primary),
                                     border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
                                     enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
-                                    focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide(color: Color(0xFFFEBE10), width: 2)),
+                                    focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide(color: AppBaseColor.primary, width: 2)),
                                   ),
                                 ),
                               ],
@@ -271,11 +272,11 @@ class _DriverAddressFieldsPageState extends State<DriverAddressFieldsPage> with 
                                 children: [
                                   Row(
                                     children: [
-                                      Icon(Icons.preview, color: Color(0xFFFEBE10), size: 20),
+                                      Icon(Icons.preview, color: AppBaseColor.primary, size: 20),
                                       SizedBox(width: 8),
                                       Text(
                                         'Address Preview',
-                                        style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: Color(0xFFFEBE10)),
+                                        style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppBaseColor.primary),
                                       ),
                                     ],
                                   ),
@@ -295,7 +296,7 @@ class _DriverAddressFieldsPageState extends State<DriverAddressFieldsPage> with 
                         ElevatedButton(
                           onPressed: _saveAddress,
                           style: ElevatedButton.styleFrom(
-                            backgroundColor: Color(0xFFFEBE10),
+                            backgroundColor: AppBaseColor.primary,
                             foregroundColor: Colors.white,
                             padding: EdgeInsets.symmetric(vertical: 16),
                             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
@@ -372,7 +373,7 @@ class AnimatedBackground extends StatelessWidget {
                   child: Icon(
                     Icons.local_taxi,
                     size: 40,
-                    color: Color(0xFFFEBE10).withOpacity(0.3),
+                    color: AppBaseColor.primary.withOpacity(0.3),
                   ),
                 ),
               );
@@ -392,7 +393,7 @@ class AnimatedBackground extends StatelessWidget {
                   child: Icon(
                     Icons.local_taxi,
                     size: 40,
-                    color: Color(0xFFFEBE10).withOpacity(0.2),
+                    color: AppBaseColor.primary.withOpacity(0.2),
                   ),
                 ),
               );

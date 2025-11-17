@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'user_document.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
+import 'appbase_color.dart';
 
 class CarDetailsPage extends StatefulWidget {
   @override
@@ -146,7 +147,7 @@ class _CarDetailsPageState extends State<CarDetailsPage> with TickerProviderStat
                               Icon(
                                 Icons.directions_car,
                                 size: 48,
-                                color: Color(0xFFFEBE10),
+                                color: AppBaseColor.primary,
                               ),
                               SizedBox(height: 12),
                               Text(
@@ -173,7 +174,7 @@ class _CarDetailsPageState extends State<CarDetailsPage> with TickerProviderStat
                         // Car Details Form Card
                         Card(
                           elevation: 8,
-                          shadowColor: Color(0xFFFEBE10),
+                          shadowColor: AppBaseColor.primary,
                           color: Colors.black12,
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(16),
@@ -329,7 +330,7 @@ class _CarDetailsPageState extends State<CarDetailsPage> with TickerProviderStat
                         ElevatedButton(
                           onPressed: _saveCarDetails,
                           style: ElevatedButton.styleFrom(
-                            backgroundColor: Color(0xFFFEBE10),
+                            backgroundColor: AppBaseColor.primary,
                             foregroundColor: Colors.white,
                             padding: EdgeInsets.symmetric(vertical: 16),
                             shape: RoundedRectangleBorder(
@@ -391,19 +392,19 @@ class _CarDetailsPageState extends State<CarDetailsPage> with TickerProviderStat
             filled: true,
             prefixIcon: Icon(
               icon,
-              color: Color(0xFFFEBE10),
+              color: AppBaseColor.primary,
             ),
             border: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
-              borderSide: BorderSide(color: Colors.yellow.shade200),
+              borderSide: BorderSide(color: Colors.orange.shade200),
             ),
             enabledBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
-              borderSide: BorderSide(color: Colors.yellow.shade200),
+              borderSide: BorderSide(color: Colors.orange.shade200),
             ),
             focusedBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
-              borderSide: BorderSide(color: Colors.yellow.shade600, width: 2),
+              borderSide: BorderSide(color: Colors.orange.shade600, width: 2),
             ),
           ),
         ),
@@ -435,7 +436,7 @@ class _CarDetailsPageState extends State<CarDetailsPage> with TickerProviderStat
           decoration: BoxDecoration(
             color: Colors.white,
             borderRadius: BorderRadius.circular(12),
-            border: Border.all(color: Color(0xFFFEBE10)),
+            border: Border.all(color: AppBaseColor.primary),
           ),
           child: DropdownButtonFormField<String>(
             value: value,
@@ -443,7 +444,7 @@ class _CarDetailsPageState extends State<CarDetailsPage> with TickerProviderStat
               hintText: hint,
               prefixIcon: Icon(
                 icon,
-                color: Color(0xFFFEBE10),
+                color: AppBaseColor.primary,
               ),
               border: InputBorder.none,
               contentPadding: EdgeInsets.symmetric(horizontal: 16, vertical: 12),
@@ -565,7 +566,7 @@ class AnimatedBackground extends StatelessWidget {
                   child: Icon(
                     Icons.local_taxi,
                     size: 40,
-                    color: Color(0xFFFEBE10).withOpacity(0.3),
+                    color: AppBaseColor.primary.withOpacity(0.3),
                   ),
                 ),
               );
@@ -585,7 +586,7 @@ class AnimatedBackground extends StatelessWidget {
                   child: Icon(
                     Icons.local_taxi,
                     size: 40,
-                    color: Color(0xFFFEBE10).withOpacity(0.2),
+                    color: AppBaseColor.primary.withOpacity(0.2),
                   ),
                 ),
               );

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'appbase_color.dart';
 
 class DriverSettingsPage extends StatefulWidget {
   const DriverSettingsPage({Key? key}) : super(key: key);
@@ -27,7 +28,7 @@ class _DriverSettingsPageState extends State<DriverSettingsPage> {
             fontWeight: FontWeight.w600,
           ),
         ),
-        backgroundColor: Color(0xFFFEBE10),
+        backgroundColor: AppBaseColor.primary,
         elevation: 0,
         iconTheme: const IconThemeData(color: Colors.white),
       ),
@@ -56,7 +57,7 @@ class _DriverSettingsPageState extends State<DriverSettingsPage> {
                   children: [
                     CircleAvatar(
                       radius: 35,
-                      backgroundColor: Color(0xFFFEBE10),
+                      backgroundColor: AppBaseColor.primary,
                       child: const Icon(
                         Icons.person,
                         size: 40,
@@ -94,7 +95,7 @@ class _DriverSettingsPageState extends State<DriverSettingsPage> {
                           const SizedBox(height: 8),
                           Row(
                             children: [
-                              Icon(Icons.star, color: Colors.amber, size: 16),
+                              Icon(Icons.star, color: AppBaseColor.primary, size: 16),
                               const SizedBox(width: 4),
                               Text(
                                 '4.8 Rating',
@@ -113,7 +114,7 @@ class _DriverSettingsPageState extends State<DriverSettingsPage> {
                       onPressed: () => _editProfile(context),
                       icon: Icon(
                         Icons.edit,
-                        color: Color(0xFFFEBE10),
+                        color: AppBaseColor.primary,
                       ),
                     ),
                   ],
@@ -370,7 +371,7 @@ class _DriverSettingsPageState extends State<DriverSettingsPage> {
                     Icon(
                       Icons.local_taxi,
                       size: 36,
-                      color: Color(0xFFF79D39),
+                      color: AppBaseColor.primary,
                     ),
                     const SizedBox(height: 12),
                     Text(
@@ -378,7 +379,7 @@ class _DriverSettingsPageState extends State<DriverSettingsPage> {
                       style: TextStyle(
                         fontSize: 18,
                         fontWeight: FontWeight.bold,
-                        color: Color(0xFFF79D39),
+                        color: AppBaseColor.primary,
                       ),
                     ),
                     const SizedBox(height: 4),
@@ -439,7 +440,7 @@ class _DriverSettingsPageState extends State<DriverSettingsPage> {
             style: TextStyle(
               fontSize: 18,
               fontWeight: FontWeight.bold,
-              color: Color(0xFFF79D39),
+              color: AppBaseColor.primary,
             ),
           ),
         ),
@@ -491,7 +492,7 @@ class _DriverSettingsPageState extends State<DriverSettingsPage> {
               ),
               child: Icon(
                 icon,
-                color: Color(0xFFF79D39),
+                color: AppBaseColor.primary,
                 size: 24,
               ),
             ),
@@ -542,7 +543,7 @@ class _DriverSettingsPageState extends State<DriverSettingsPage> {
             ),
             child: Icon(
               icon,
-              color: Color(0xFFF79D39),
+              color: AppBaseColor.primary,
               size: 24,
             ),
           ),
@@ -572,7 +573,7 @@ class _DriverSettingsPageState extends State<DriverSettingsPage> {
           Switch(
             value: value,
             onChanged: onChanged,
-            activeColor: Color(0xFFF79D39),
+            activeColor: AppBaseColor.primary,
           ),
         ],
       ),
